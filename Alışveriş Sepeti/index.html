@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+    
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sepet Sistemi</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+</head>
+
+<body>
+
+  <h1>Alişveriş Sepeti Uygulamasi</h1>
+  <input id="urunAdi" placeholder="Ürün Adı">
+  <input id="urunFiyat" type="number" placeholder="Fiyat">
+  <select id="urunTur">
+    <option value="elektronik">Elektronik</option>
+    <option value="gida">Gıda</option>
+    <option value="giyim">Giyim</option>
+  </select>
+  <select id="urunKdv">
+    <option value="0.01">%1</option>
+    <option value="0.08">%8</option>
+    <option value="0.18">%18</option>
+  </select>
+  <button onclick="urunEkle()">Ekle</button>
+
+  <h3>Ürünler</h3>
+  <table id="urunTablosu">
+    <tr><th>Ad</th><th>Fiyat</th><th>Tür</th><th>KDV</th><th>Sepete Ekle</th></tr>
+  </table>
+
+  <h3>Sepet</h3>
+  <table id="sepetTablosu">
+    <tr><th>Ad</th><th>Fiyat</th><th>Miktar</th><th>KDV</th><th>Tür</th><th>Sil</th></tr>
+  </table>
+
+  <h4 id="araToplam">Ara Toplam: 0 TL</h4>
+  <h4 id="kdvToplam">KDV Toplam: 0 TL</h4>
+  <h4 id="toplam">Toplam: 0 TL</h4>
+
+  <h3>Kampanya Ayarları</h3>
+  <label>KDV Oranı:</label>
+  <select id="kampanyaKdv">
+    <option value="">--Seç--</option>
+    <option value="0.01">%1</option>
+    <option value="0.08">%8</option>
+    <option value="0.18">%18</option>
+  </select>
+  <input id="kdvIndirim" type="number" placeholder="% İndirim">
+  <button onclick="kampanyaKdvUygula()">KDV Kampanya Uygula</button><br>
+
+  <label>Tür:</label>
+  <select id="kampanyaTur">
+    <option value="">--Seç--</option>
+    <option value="elektronik">Elektronik</option>
+    <option value="gida">Gıda</option>
+    <option value="giyim">Giyim</option>
+  </select>
+  <input id="turIndirim" type="number" placeholder="% İndirim">
+  <button onclick="kampanyaTurUygula()">Tür Kampanya Uygula</button><br><br>
+  
+
+  
+</body>
+
+</html>
